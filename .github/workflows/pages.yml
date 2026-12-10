@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - arena/d6aee0e3-big
   workflow_dispatch:
 
 permissions:
