@@ -1,10 +1,9 @@
-name: Deploy Plinko After Dark to GitHub Pages
+name: Deploy site to GitHub Pages
 
 on:
   push:
     branches:
       - main
-      - arena/884c529e-big
   workflow_dispatch:
 
 permissions:
